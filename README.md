@@ -10,7 +10,8 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sathish-kumar-p-ba64342a1"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <!-- Email and 3D portfolio badges go here once ready. -->
+  <a href="https://saisports.github.io"><img src="https://img.shields.io/badge/3D%20portfolio-open-3DE0FF?style=for-the-badge&logo=threedotjs&logoColor=black" alt="3D portfolio" /></a>
+  <!-- Email badge goes here once ready. -->
 </p>
 
 ---
