@@ -51,15 +51,10 @@ These are products in progress, so the code is private for now.
 - **Guardian** — an SOS badge that alerts guardians and dispatches help, simulated end to end on Twilio and Segment.
 - **Mythology battler** — a 2D tag-team fighter with heroes from Indian epics, built in Godot for fun.
 
-### 📈 GitHub activity
+### 🔥 Contribution streak
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Saisports&show_icons=true&hide_border=true&bg_color=2a0f1f&title_color=3DE0FF&icon_color=ff2e7e&text_color=ffffff&count_private=true" alt="GitHub stats" height="165" />
   <img src="https://streak-stats.demolab.com?user=Saisports&hide_border=true&background=2a0f1f&ring=3DE0FF&fire=ff2e7e&currStreakLabel=3DE0FF&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=ffb3a7" alt="Contribution streak" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Saisports&bg_color=2a0f1f&color=ffffff&line=3DE0FF&point=ff2e7e&area=true&area_color=3DE0FF&hide_border=true" alt="Activity graph" width="100%" />
 </p>
 
 <p align="center">
