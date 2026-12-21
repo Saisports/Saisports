@@ -32,12 +32,24 @@ I'm a Technical Support Engineer at Twilio, working on Twilio Voice and Segment.
   <img src="https://img.shields.io/badge/Twilio%20Voice-F22F46?style=flat-square&logo=twilio&logoColor=white" alt="Twilio Voice" />
   <img src="https://img.shields.io/badge/Segment-52BD94?style=flat-square&logo=segment&logoColor=white" alt="Segment" />
   <img src="https://img.shields.io/badge/Claude%20%2F%20MCP-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude and MCP" />
+  <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana" />
+  <img src="https://img.shields.io/badge/OpenSearch-005EB8?style=flat-square&logo=opensearch&logoColor=white" alt="OpenSearch" />
+  <img src="https://img.shields.io/badge/Kibana-005571?style=flat-square&logo=kibana&logoColor=white" alt="Kibana" />
+  <img src="https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white" alt="BigQuery" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
   <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
   <img src="https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white" alt="Godot" />
 </p>
+
+### 🧭 How I work a ticket
+
+1. **Read the ticket:** Claude Code, with my own support skill, pulls out what the customer saw and what to check first.
+2. **Follow the telemetry:** through MCP, I run SQL in Grafana and BigQuery to trace the call or event end to end.
+3. **Check the logs:** OpenSearch and Kibana show what each service logged at that moment.
+4. **Answer with evidence:** I write up the cause, the fix and the proof, so the customer can act on it straight away.
 
 ### 🔓 Open source
 
