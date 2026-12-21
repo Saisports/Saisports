@@ -1,0 +1,67 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2a0f1f,100:6b1d3a&height=190&section=header&text=Dante&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Voice%20AI%20%C2%B7%20Support%20Engineering%20%C2%B7%20Agents&descAlignY=60&descSize=18&animation=fadeIn" alt="Dante" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/Saisports">
+    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=500&size=22&duration=3200&pause=900&color=3DE0FF&center=true&vCenter=true&width=640&lines=Technical+Support+Engineer+at+Twilio;I+build+voice+agents+on+Twilio+Voice;MCP+servers+%2B+AI+agents+for+support+teams;Segment+data+pipelines%2C+debugged+end+to+end" alt="What I do" />
+  </a>
+</p>
+
+<!-- Contact badges (LinkedIn, email, 3D portfolio) go here once they are ready. -->
+
+---
+
+### Hi, I'm Dante 👋
+
+I'm a Technical Support Engineer at Twilio, working on Twilio Voice and Segment. I spend my days untangling call flows and data pipelines, and my evenings turning what I learn into AI agents that make support faster.
+
+- 🎙️ Building voice AI agents on Twilio ConversationRelay with Claude
+- 🧩 Writing MCP servers so AI assistants can work with real support tools
+- 🤖 Working toward a multi-agent system that handles support tickets end to end
+- 📚 Learning: Model Context Protocol, Claude Code, agent orchestration
+- 🌏 Based in India, open to remote roles in support engineering, voice AI and forward-deployed engineering
+
+### 🛠️ Tools I work with
+
+<p>
+  <img src="https://img.shields.io/badge/Twilio%20Voice-F22F46?style=flat-square&logo=twilio&logoColor=white" alt="Twilio Voice" />
+  <img src="https://img.shields.io/badge/Segment-52BD94?style=flat-square&logo=segment&logoColor=white" alt="Segment" />
+  <img src="https://img.shields.io/badge/Claude%20%2F%20MCP-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude and MCP" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white" alt="Godot" />
+</p>
+
+### 🔓 Open source
+
+| Repo | What it is |
+| --- | --- |
+| [segment-mcp](https://github.com/Saisports/segment-mcp) | An MCP server for the Twilio Segment Public API. Read-first: write tools stay off unless you opt in. |
+<!-- Add rows here as more skill repos go public, e.g. the voice agent demo and the ticket automation work. -->
+
+### 🚀 What I'm building
+
+These are products in progress, so the code is private for now.
+
+- **velai** — a booking app for skilled local workers in Trichy (construction, repairs and home services). Flutter + Supabase, in pilot.
+- **Roadside claim voice agent** — a phone agent that takes a car breakdown claim, verifies the driver and keeps them updated. Twilio Voice + Claude.
+- **Guardian** — an SOS badge that alerts guardians and dispatches help, simulated end to end on Twilio and Segment.
+- **Mythology battler** — a 2D tag-team fighter with heroes from Indian epics, built in Godot for fun.
+
+### 📈 GitHub activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Saisports&show_icons=true&hide_border=true&bg_color=2a0f1f&title_color=3DE0FF&icon_color=ff2e7e&text_color=ffffff&count_private=true" alt="GitHub stats" height="165" />
+  <img src="https://streak-stats.demolab.com?user=Saisports&hide_border=true&background=2a0f1f&ring=3DE0FF&fire=ff2e7e&currStreakLabel=3DE0FF&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=ffb3a7" alt="Contribution streak" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Saisports&bg_color=2a0f1f&color=ffffff&line=3DE0FF&point=ff2e7e&area=true&area_color=3DE0FF&hide_border=true" alt="Activity graph" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6b1d3a,100:2a0f1f&height=110&section=footer" alt="" width="100%" />
+</p>
