@@ -18,18 +18,21 @@
 
 ### Hi, I'm Sathish 👋
 
-I'm a Technical Support Engineer at Twilio, working on Twilio Voice and Segment. I spend my days untangling call flows and data pipelines, and my evenings turning what I learn into AI agents that make support faster.
+I'm a Technical Support Engineer at Twilio, working on Programmable Voice, TwiML, WebRTC, ConversationRelay, SIP and Segment. I spend my days untangling call flows and data pipelines, and my evenings turning what I learn into AI agents that make support faster.
 
 - 🎙️ Building voice AI agents on Twilio ConversationRelay with Claude
 - 🧩 Writing MCP servers so AI assistants can work with real support tools
 - 🤖 Working toward a multi-agent system that handles support tickets end to end
-- 📚 Learning: Model Context Protocol, Claude Code, agent orchestration
+- 🧑‍🔧 Founder of **velai**, a worker-booking app for Trichy, now in pilot
 - 🌏 Based in India, open to remote roles in support engineering, voice AI and forward-deployed engineering
 
 ### 🛠️ Tools I work with
 
 <p>
-  <img src="https://img.shields.io/badge/Twilio%20Voice-F22F46?style=flat-square&logo=twilio&logoColor=white" alt="Twilio Voice" />
+  <img src="https://img.shields.io/badge/Programmable%20Voice-F22F46?style=flat-square&logo=twilio&logoColor=white" alt="Programmable Voice" />
+  <img src="https://img.shields.io/badge/WebRTC-F22F46?style=flat-square&logo=twilio&logoColor=white" alt="WebRTC" />
+  <img src="https://img.shields.io/badge/SIP-F22F46?style=flat-square&logo=twilio&logoColor=white" alt="SIP" />
+  <img src="https://img.shields.io/badge/TwiML-F22F46?style=flat-square&logo=twilio&logoColor=white" alt="TwiML" />
   <img src="https://img.shields.io/badge/Segment-52BD94?style=flat-square&logo=segment&logoColor=white" alt="Segment" />
   <img src="https://img.shields.io/badge/Claude%20%2F%20MCP-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude and MCP" />
   <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana" />
@@ -50,6 +53,12 @@ I'm a Technical Support Engineer at Twilio, working on Twilio Voice and Segment.
 2. **Follow the telemetry:** through MCP, I run SQL in Grafana and BigQuery to trace the call or event end to end.
 3. **Check the logs:** OpenSearch and Kibana show what each service logged at that moment.
 4. **Answer with evidence:** I write up the cause, the fix and the proof, so the customer can act on it straight away.
+
+### 📚 Learning
+
+- **Claude Code 101** (Anthropic): completed
+- **Intro to MCP** (Anthropic): in progress
+- 17 licenses and certifications on [LinkedIn](https://www.linkedin.com/in/sathish-kumar-p-ba64342a1), most of them LinkedIn Learning courses, and growing
 
 ### 🔓 Open source
 
