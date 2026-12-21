@@ -8,7 +8,10 @@
   </a>
 </p>
 
-<!-- Contact badges (LinkedIn, email, 3D portfolio) go here once they are ready. -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/sathish-kumar-p-ba64342a1"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <!-- Email and 3D portfolio badges go here once ready. -->
+</p>
 
 ---
 
