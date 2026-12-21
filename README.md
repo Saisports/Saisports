@@ -3,14 +3,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Saisports">
+  <a href="https://github.com/sathish-26-ai">
     <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=500&size=22&duration=3200&pause=900&color=3DE0FF&center=true&vCenter=true&width=640&lines=Technical+Support+Engineer+at+Twilio;I+build+voice+agents+on+Twilio+Voice;MCP+servers+%2B+AI+agents+for+support+teams;Segment+data+pipelines%2C+debugged+end+to+end" alt="What I do" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sathish-kumar-p-ba64342a1"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://saisports.github.io"><img src="https://img.shields.io/badge/3D%20portfolio-open-3DE0FF?style=for-the-badge&logo=threedotjs&logoColor=black" alt="3D portfolio" /></a>
+  <a href="https://sathish-26-ai.github.io"><img src="https://img.shields.io/badge/3D%20portfolio-open-3DE0FF?style=for-the-badge&logo=threedotjs&logoColor=black" alt="3D portfolio" /></a>
   <!-- Email badge goes here once ready. -->
 </p>
 
@@ -43,7 +43,7 @@ I'm a Technical Support Engineer at Twilio, working on Twilio Voice and Segment.
 
 | Repo | What it is |
 | --- | --- |
-| [segment-mcp](https://github.com/Saisports/segment-mcp) | An MCP server for the Twilio Segment Public API. Read-first: write tools stay off unless you opt in. |
+| [segment-mcp](https://github.com/sathish-26-ai/segment-mcp) | An MCP server for the Twilio Segment Public API. Read-first: write tools stay off unless you opt in. |
 <!-- Add rows here as more skill repos go public, e.g. the voice agent demo and the ticket automation work. -->
 
 ### 🚀 What I'm building
@@ -58,7 +58,7 @@ These are products in progress, so the code is private for now.
 ### 🔥 Contribution streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Saisports&hide_border=true&background=2a0f1f&ring=3DE0FF&fire=ff2e7e&currStreakLabel=3DE0FF&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=ffb3a7" alt="Contribution streak" height="165" />
+  <img src="https://streak-stats.demolab.com?user=sathish-26-ai&hide_border=true&background=2a0f1f&ring=3DE0FF&fire=ff2e7e&currStreakLabel=3DE0FF&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=ffb3a7" alt="Contribution streak" height="165" />
 </p>
 
 <p align="center">
