@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2a0f1f,100:6b1d3a&height=190&section=header&text=Dante&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Voice%20AI%20%C2%B7%20Support%20Engineering%20%C2%B7%20Agents&descAlignY=60&descSize=18&animation=fadeIn" alt="Dante" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2a0f1f,100:6b1d3a&height=190&section=header&text=Sathish&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Voice%20AI%20%C2%B7%20Support%20Engineering%20%C2%B7%20Agents&descAlignY=60&descSize=18&animation=fadeIn" alt="Sathish" width="100%" />
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 
 ---
 
-### Hi, I'm Dante 👋
+### Hi, I'm Sathish 👋
 
 I'm a Technical Support Engineer at Twilio, working on Twilio Voice and Segment. I spend my days untangling call flows and data pipelines, and my evenings turning what I learn into AI agents that make support faster.
 
